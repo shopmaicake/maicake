@@ -1,0 +1,28 @@
+<script>
+const products=[
+{name:"Bánh mì bơ",price:"25k",img:"https://images.unsplash.com/photo-1509440159596-0249088772ff",desc:"Thơm bơ"},
+{name:"Bánh mì phô mai",price:"30k",img:"https://images.unsplash.com/photo-1585238342028-4f66f8d2df4e",desc:"Phô mai"},
+{name:"Bánh mì xúc xích",price:"28k",img:"https://images.unsplash.com/photo-1608198093002-ad4e005484ec",desc:"Xúc xích"},
+{name:"Bánh mì ngọt",price:"20k",img:"https://images.unsplash.com/photo-1608198093002-ad4e005484ec",desc:"Ngọt"}
+];
+
+function render(list){
+  document.getElementById("products").innerHTML=list.map(p=>`
+  <div class="card">
+    <img src="${p.img}">
+    <h4>${p.name}</h4>
+    <p>${p.desc}</p>
+    <div class="price">${p.price}</div>
+    <button class="btn">Đặt</button>
+  </div>`).join('');
+}
+
+function search(){
+  const key=document.getElementById("searchInput").value.toLowerCase();
+  render(products.filter(p=>p.name.toLowerCase().includes(key)||p.desc.toLowerCase().includes(key)));
+}
+
+function go(p){location.href=p;}
+
+render(products);
+</script>

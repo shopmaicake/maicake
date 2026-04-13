@@ -1,9 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bánh mì - MaiCake</title>
+
+<style>
+body{margin:0;font-family:sans-serif;background:#f6f6f6}
+.header{background:#6b2d2d;padding:10px;color:#fff;position:sticky;top:0}
+.top{display:flex;gap:8px;align-items:center}
+.search{flex:1;display:flex}
+.search input{flex:1;padding:10px;border:none;border-radius:20px 0 0 20px}
+.search button{padding:10px;border:none;background:#4a1f1f;color:#fff;border-radius:0 20px 20px 0}
+
+.menu{display:flex;overflow-x:auto;background:#5a2424}
+.menu span{padding:10px;color:#fff;white-space:nowrap}
+
+.title{padding:10px;font-weight:bold}
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+  padding:10px;
+}
+
+.card{
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+.card img{
+  width:100%;
+  height:120px;
+  object-fit:cover;
+}
+
+.card h4{margin:5px;font-size:14px}
+.card p{margin:5px;font-size:12px;color:#666}
+
+.price{margin:5px;color:#e91e63;font-weight:bold}
+
+.btn{
+  width:90%;
+  margin:8px auto;
+  display:block;
+  padding:8px;
+  border:none;
+  border-radius:8px;
+  background:#6b2d2d;
+  color:#fff;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="top">
+    <a href="index.html" style="color:white;text-decoration:none;font-size:20px;">🍰</a>
+    <div class="search">
+      <input id="searchInput" placeholder="Tìm bánh...">
+      <button onclick="search()">🔍</button>
+    </div>
+  </div>
+</div>
+
+<!-- MENU -->
+<div class="menu">
+  <span onclick="go('index.html')">Home</span>
+  <span onclick="go('sanpham.html')">All</span>
+  <span onclick="go('birthday.html')">Birthday</span>
+  <span onclick="go('bread.html')">Bread</span>
+</div>
+
+<!-- TITLE -->
+<div class="title">🍞 Bánh mì</div>
+
+<!-- PRODUCTS -->
+<div id="products" class="products"></div>
+
 <script>
 const products=[
-{name:"Bánh mì bơ",price:"25k",img:"https://images.unsplash.com/photo-1509440159596-0249088772ff",desc:"Thơm bơ"},
-{name:"Bánh mì phô mai",price:"30k",img:"https://images.unsplash.com/photo-1585238342028-4f66f8d2df4e",desc:"Phô mai"},
-{name:"Bánh mì xúc xích",price:"28k",img:"https://images.unsplash.com/photo-1608198093002-ad4e005484ec",desc:"Xúc xích"},
-{name:"Bánh mì ngọt",price:"20k",img:"https://images.unsplash.com/photo-1608198093002-ad4e005484ec",desc:"Ngọt"}
+{
+name:"Bánh mì bơ",
+price:"25k",
+img:"https://images.unsplash.com/photo-1509440159596-0249088772ff",
+desc:"Thơm bơ mềm"
+},
+{
+name:"Bánh mì phô mai",
+price:"30k",
+img:"https://images.unsplash.com/photo-1585238342028-4f66f8d2df4e",
+desc:"Phô mai kéo sợi"
+},
+{
+name:"Bánh mì xúc xích",
+price:"28k",
+img:"https://images.unsplash.com/photo-1608198093002-ad4e005484ec",
+desc:"Đậm vị xúc xích"
+},
+{
+name:"Bánh mì ngọt",
+price:"20k",
+img:"https://images.unsplash.com/photo-1551024506-0bccd828d307",
+desc:"Ngọt nhẹ dễ ăn"
+},
+{
+name:"Bánh mì chocolate",
+price:"22k",
+img:"https://images.unsplash.com/photo-1549931319-a545dcf3bc73",
+desc:"Nhân socola"
+},
+{
+name:"Bánh mì hạnh nhân",
+price:"27k",
+img:"https://images.unsplash.com/photo-1608198093002-ad4e005484ec",
+desc:"Giòn thơm"
+}
 ];
 
 function render(list){
@@ -26,3 +143,6 @@ function go(p){location.href=p;}
 
 render(products);
 </script>
+
+</body>
+</html>

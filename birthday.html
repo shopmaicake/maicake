@@ -40,25 +40,21 @@ body{margin:0;font-family:sans-serif;background:#f6f6f6}
 
 <div class="menu">
   <span onclick="go('index.html')">Home</span>
-  <span onclick="go('sanpham.html')">Tt c</span>
-  <span onclick="go('birthday.html')">B�nh sinh nht</span>
-  <span onclick="go('bread.html')">B�nh m�</span>
-  <span onclick="go('promo.html')">Khuyn m�i</span>
+  <span onclick="go('sanpham.html')">Tất cả</span>
+  <span onclick="go('birthday.html')">Bánh sinh nhật</span>
+  <span onclick="go('bread.html')">Bánh mì</span>
+  <span onclick="go('promo.html')">Khuyến mãi</span>
 </div>
 
-<div class="banner">
-  <img src="https://images.unsplash.com/photo-1607478900766-efe13248b125">
-</div>
-
-<div class="title">🔥 Nổi bật</div>
+<div class="title">Nổi bật</div>
 <div id="products" class="products"></div>
 
 <script>
 const products=[
-{name:"Birthday Chocolate",price:"400k",img:"https://images.unsplash.com/photo-1605475128023-6c3c5e8f3025",desc:"Sinh nhật"},
-{name:"Oreo Cake",price:"420k",img:"https://images.unsplash.com/photo-1599785209707-28c07c6d04aa",desc:"Oreo"},
+{name:"Birthday Chocolate",price:"400k",img:"https://i.postimg.cc/DZxRrNBY/Banh-gato-socola-mini-1.webp",desc:"Sinh nhật"},
+{name:"Oreo Cake",price:"420k",img:"https://i.postimg.cc/MHc3ypcv/Cach-lam-banh-cheesecake-01-500x500.jpg",desc:"Oreo"},
 {name:"Mango Cake",price:"390k",img:"https://images.unsplash.com/photo-1621303837174-89787a7d4729",desc:"Xoài"},
-{name:"Strawberry Party",price:"410k",img:"https://images.unsplash.com/photo-1565958011703-44f9829ba187",desc:"Tiệc"}
+{name:"Strawberry Party",price:"410k",img:"https://images.unsplash.com/photo-1565958011703-44f9829ba187",desc:"Tiệc"}
 ];
 
 function render(list){
